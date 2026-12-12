@@ -3,7 +3,7 @@ import './App.css'
 import ListTask from './components/ListTask'
 import axios from 'axios';
 import CreateList from './components/CreateList';
-import { Toaster } from 'react-hot-toast'; // Импортируем контейнер для уведомлений
+import { Toaster } from 'react-hot-toast';
 
 function App() {
   const [tasks, setTasks] = useState([]);
@@ -20,10 +20,9 @@ function App() {
 
   return (
     <div className='w-full h-screen flex justify-center items-center'>
-      <Toaster position="top-center" /> {/* Место для появления тостов */}
+      <Toaster position="top-center" /> 
       <div className='w-183.75 text-white'>
         <CreateList getTask={getTask} />
-        {/* Передаем getTask сюда тоже! */}
         <ListTask data={tasks} getTask={getTask} /> 
       </div>
     </div>
